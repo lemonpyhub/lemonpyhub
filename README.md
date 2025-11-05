@@ -26,7 +26,7 @@ The **main site with all tools and updates** is here:
 
 You can also visit this page, which will **automatically redirect** to the main site:  
 
-[Redirect Page](https://lemonpyhub.github.io/lemonpyhub/)  
+[Redirect Page](https://lemonpyhub.github.io/)  
 
 ---
 
